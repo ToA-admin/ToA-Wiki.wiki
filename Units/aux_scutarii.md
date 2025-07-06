@@ -27,7 +27,7 @@
 
 ### Description
 
-Scutarii are well-equipped light infantry armed with swords, shields and heavy javelins.They are called by the Romans because of their distinctive, large, oval shields (the Latin for shield being âscutumâ). They fight with heavy javelins and swords, peppering the enemy with missiles before closing up for hand-to-hand combat. Centuries of feuding among the hill tribes have hardened the people so there is no shortage of tough and cunning warriors - they are quite handy when springing tactical ambushes on enemy units.
+Scutarii are well-equipped light infantry armed with swords, shields and heavy javelins.They are called by the Romans because of their distinctive, large, oval shields (the Latin for shield being 'scutum'). They fight with heavy javelins and swords, peppering the enemy with missiles before closing up for hand-to-hand combat. Centuries of feuding among the hill tribes have hardened the people so there is no shortage of tough and cunning warriors - they are quite handy when springing tactical ambushes on enemy units.
 
 Historically, the design of the later Roman legionary sword (or gladius) was influenced by the blades carried by these men. The design was adopted after Roman armies had faced large formations of scutarii during the First Punic War.
 

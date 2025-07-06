@@ -32,5 +32,5 @@ These superior mercenaries from the island of Rhodes are famed for their ability
  
 Rhodian slingers carry a shoulder bag with lead shot and several spare slings suitable for various ranges (a shot typically weighs no more than 55g - a couple of ounces). Trained from infancy, these missile troops also include men drawn from the hilly areas of mainland Greece.
 
-They carry only a small shield for protection, and are best kept out of hand-to-hand combat. They are, however, highly mobile and donât tire easily.
+They carry only a small shield for protection, and are best kept out of hand-to-hand combat. They are, however, highly mobile and don't tire easily.
 

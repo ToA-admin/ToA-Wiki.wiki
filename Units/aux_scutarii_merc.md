@@ -26,7 +26,7 @@
 
 ### Description
 
-These scutarii mercenaries are well-equipped light infantry, sometimes referred to as scutarii by the Romans because of their large oval shields (the Latin for shield being âscutumâ). Armed with heavy javelins as well as swords, they fight by bombarding the enemy and then closing to fight hand to hand, in a similar way to Roman legionaries.
+These scutarii mercenaries are well-equipped light infantry, sometimes referred to as scutarii by the Romans because of their large oval shields (the Latin for shield being 'scutum'). Armed with heavy javelins as well as swords, they fight by bombarding the enemy and then closing to fight hand to hand, in a similar way to Roman legionaries.
 
 Centuries of feuding among the Spanish hill tribes have hardened the people so there is no shortage of tough, brave warriors.
 
