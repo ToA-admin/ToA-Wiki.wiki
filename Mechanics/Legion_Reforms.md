@@ -1,5 +1,7 @@
 # Legion Reforms
 
+![](Images/legion_reform.png)
+
 ### Trigger
 
 The Legion Reforms trigger when the [Samnites](samnites) are destroyed.

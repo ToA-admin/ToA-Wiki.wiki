@@ -1,5 +1,7 @@
 # Imperial Reforms
 
+![](Images/imperial_reform.png)
+
 ### Trigger
 
 The Imperial Reforms trigger when the Romans are unified under the [Roman Empire](roman_empire) faction (which happens when only 1 roman faction is left alive).

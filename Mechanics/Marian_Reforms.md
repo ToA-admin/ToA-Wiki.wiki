@@ -1,5 +1,7 @@
 # Marian Reforms
 
+![](Images/marian_reform.png)
+
 ### Trigger
 
 The Marian Reforms trigger when the Roman factions control a combined 41 settlements or more.
