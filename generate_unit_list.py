@@ -19,7 +19,7 @@ for md_file in sorted(md_files):
         else:
             title = md_file  # fallback if file is empty
     # add as markdown link
-    md_file = "Units/" + md_file
+    md_file = md_file.replace('.md', '')
     lines.append(f"- [{title}]({md_file})")
 
 # write output
