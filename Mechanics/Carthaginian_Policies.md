@@ -1,6 +1,6 @@
 # Carthaginian Policies
 
-![](Images/carthaginian_policies.png)
+![](Mechanics/Images/carthaginian_policies.png)
 
 The Carthaginians have a set of policies (either local or global) that they can enforce in the settlements they control. Each one of these policies has its perks and drawbacks.
 

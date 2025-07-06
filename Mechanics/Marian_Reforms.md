@@ -1,6 +1,6 @@
 # Marian Reforms
 
-![](Images/marian_reform.png)
+![](Mechanics/Images/marian_reform.png)
 
 ### Trigger
 

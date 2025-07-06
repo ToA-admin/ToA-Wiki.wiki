@@ -1,6 +1,6 @@
 # Carthaginian Elephants
 
-![](Images/carthage_cataphract_elephant.png)
+![](Mechanics/Images/carthage_cataphract_elephant.png)
 
 The Carthaginians have two main ways to get elephant units.
 

@@ -1,6 +1,6 @@
 # Imperial Reforms
 
-![](Images/imperial_reform.png)
+![](Mechanics/Images/imperial_reform.png)
 
 ### Trigger
 

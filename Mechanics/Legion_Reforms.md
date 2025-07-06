@@ -1,6 +1,6 @@
 # Legion Reforms
 
-![](Images/legion_reform.png)
+![](Mechanics/Images/legion_reform.png)
 
 ### Trigger
 

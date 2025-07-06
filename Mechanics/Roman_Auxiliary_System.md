@@ -1,6 +1,6 @@
 # Roman Auxiliary System
 
-![](Images/roman_roman_auxiliary_ii_constructed.png)
+![](Mechanics/Images/roman_roman_auxiliary_ii_constructed.png)
 
 ### Trigger
 

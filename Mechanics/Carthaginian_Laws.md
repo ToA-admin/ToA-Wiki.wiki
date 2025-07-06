@@ -1,6 +1,6 @@
 # Carthaginian Law Proposals
 
-![](Images/carthaginian_laws.png)
+![](Mechanics/Images/carthaginian_laws.png)
 
 The Carthaginians have a set of laws they can put forward in the Council.
 

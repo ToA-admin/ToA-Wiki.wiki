@@ -1,6 +1,6 @@
 # Carthaginian Mercenary System
 
-![](Images/carthaginian_mercs.png)
+![](Mechanics/Images/carthaginian_mercs.png)
 
 The Carthaginians have a very particular way of recruiting troops outside their homeland in Africa. They recruit local mercenaries wherever they are through 5 different possibilities:
 
