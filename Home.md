@@ -7,7 +7,7 @@ This is a wiki with information about the Total War: Rome Remastered mod, Tales 
 
 Click on a link of interest below or find the page you are looking for on the sidebar!
 
-- [Factions](Factions.md)
-- [Units](Units.md)
-- [Buildings](Buildings.md)
-- [Mechanics](Mechanics.md)
+- [Factions](Factions)
+- [Units](Units)
+- [Buildings](Buildings)
+- [Mechanics](Mechanics)
