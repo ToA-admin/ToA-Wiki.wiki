@@ -1,1 +1,13 @@
-Welcome to the ToA-Wiki wiki!
+# Tales of Antiquity Wiki
+
+This is a wiki with information about the Total War: Rome Remastered mod, Tales of Antiquity.
+
+- [Steam](https://steamcommunity.com/sharedfiles/filedetails/?id=2739515556)
+- [Discord](https://discord.gg/k9Rn6FtxzG)
+
+Click on a link of interest below or find the page you are looking for on the sidebar!
+
+- [Factions](factions.md)
+- [Units](units.md)
+- [Buildings](buildings.md)
+- [Mechanics](mechanics.md)
