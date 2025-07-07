@@ -22,8 +22,8 @@
 
 ## Massilia
 
-- [Ally Help](Massilian_Allies)
 - [Government](Massilian_Gvt)
+- [Ally Help](Massilian_Allies)
 
 ## Greeks
 
