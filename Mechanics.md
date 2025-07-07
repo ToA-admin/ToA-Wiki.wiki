@@ -27,7 +27,7 @@
 
 ## Greeks
 
+- [Unique Abilities](Greek_Faction_Abilities)
 - [Government Systems](Greek_Gvt)
-- [Faction Special Abilities](Greek_Faction_Abilities)
 - [Colonies](Greek_Colonies)
 - [Breaking Superfaction Alliances](Greek_Break_Superfaction)
