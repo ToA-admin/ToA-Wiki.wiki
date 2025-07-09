@@ -17,8 +17,6 @@ The Hall of Heroes is a place where warriors gather to carouse until senseless, 
 
 ### Effects:
 
- - Allows recruitment of [Recruit Local Troops](iberian_recruitment) is_player hidden_resource iberian_recruitment_available
- - Allows recruitment of [Levy Settlement](iberian_conscription) is_player hidden_resource iberian_recruitment_available
- - Allows recruitment of [African Infantry](african_infantry) (in Africa)
- - Allows recruitment of [Poeni Infantry](carthaginian_heavy_infantry) (in Africa)
+ - Allows recruitment of [Recruit Local Troops](Iberian_Recruitment)
+ - Allows recruitment of [Levy Settlement](Iberian_Recruitment)
 

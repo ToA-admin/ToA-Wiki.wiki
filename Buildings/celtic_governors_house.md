@@ -19,7 +19,7 @@ This is where workers are called in time of war, and where orders are issued for
 
 ### Effects:
 
- - Allows recruitment of [Request Help](request_help_roman) is_player hidden_resource can_request_help_roman
- - Allows recruitment of [Request Help](request_help_carthage) is_player hidden_resource can_request_help_carthage
- - Allows recruitment of [Request Help](request_help_massilia) is_player hidden_resource can_request_help_massilia
+ - Allows recruitment of [Request Help](Iberian_Allies) is_player hidden_resource can_request_help_roman
+ - Allows recruitment of [Request Help](Iberian_Allies) is_player hidden_resource can_request_help_carthage
+ - Allows recruitment of [Request Help](Iberian_Allies) is_player hidden_resource can_request_help_massilia
 

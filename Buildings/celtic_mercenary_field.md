@@ -15,16 +15,13 @@ The Celtic people are renowned across the Mediterranean for their ferocity. This
  - [Celtiberi](celtiberi)
 
 
-### Requirements:
-
- - merchant_colony_conditions
 
 ### Effects:
 
- - +15% Trade building_
- - -1.0% Growth building_
- - +1 Light Weapons Upgrade building_
- - +1 Heavy Weapons Upgrade building_
- - +1 Missile Weapons Upgrade building_
- - +1 Experience for troops recruited in the settlement building_
+ - +15% Trade
+ - -1.0% Growth
+ - +1 Light Weapons Upgrade
+ - +1 Heavy Weapons Upgrade
+ - +1 Missile Weapons Upgrade
+ - +1 Experience for troops recruited in the settlement
 

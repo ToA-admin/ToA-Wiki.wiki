@@ -15,6 +15,4 @@ Learning to skirmish effectively requires an open space where lightly armed and 
  - [Celtiberi](celtiberi)
 
 
-### Effects:
-
 

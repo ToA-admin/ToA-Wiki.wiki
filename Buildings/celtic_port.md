@@ -21,22 +21,4 @@ Militarily, ports are important because they have the men and equipment needed t
 
  - Allows recruitment of [Boats](naval_boats)
  - +1 Trade Fleet
- - +5% Trade hidden_resource player_capital hidden_resource own_cyrene hidden_resource colony_cyrene
- - +5% Trade hidden_resource player_capital hidden_resource own_messana hidden_resource colony_messana
- - +5% Trade hidden_resource player_capital hidden_resource own_croton hidden_resource colony_croton
- - +5% Trade hidden_resource player_capital hidden_resource own_tarentum hidden_resource colony_tarentum
- - +5% Trade hidden_resource player_capital hidden_resource own_sinope hidden_resource colony_sinope
- - +5% Trade hidden_resource player_capital hidden_resource own_chersonesos hidden_resource colony_chersonesos
- - +5% Trade hidden_resource player_capital hidden_resource own_tarsus hidden_resource colony_tarsus
- - +5% Trade hidden_resource player_capital hidden_resource own_byzantium hidden_resource colony_byzantium
- - +5% Trade hidden_resource player_capital hidden_resource own_apollonia hidden_resource colony_apollonia
- - +15% Trade hidden_resource colony hidden_resource own_cyrene hidden_resource colony_cyrene
- - +15% Trade hidden_resource colony hidden_resource own_messana hidden_resource colony_messana
- - +15% Trade hidden_resource colony hidden_resource own_croton hidden_resource colony_croton
- - +15% Trade hidden_resource colony hidden_resource own_tarentum hidden_resource colony_tarentum
- - +15% Trade hidden_resource colony hidden_resource own_sinope hidden_resource colony_sinope
- - +15% Trade hidden_resource colony hidden_resource own_chersonesos hidden_resource colony_chersonesos
- - +15% Trade hidden_resource colony hidden_resource own_tarsus hidden_resource colony_tarsus
- - +15% Trade hidden_resource colony hidden_resource own_byzantium hidden_resource colony_byzantium
- - +15% Trade hidden_resource colony hidden_resource own_apollonia hidden_resource colony_apollonia
 

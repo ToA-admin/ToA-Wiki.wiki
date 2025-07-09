@@ -17,6 +17,6 @@ A Muster Field provides a space for training warriors to work together in battle
 
 ### Effects:
 
- - Allows recruitment of [Recruit Local Troops](iberian_recruitment) is_player hidden_resource iberian_recruitment_available
- - Allows recruitment of [Levy Settlement](iberian_conscription) is_player hidden_resource iberian_recruitment_available
+ - Allows recruitment of [Recruit Local Troops](Iberian_Recruitment)
+ - Allows recruitment of [Levy Settlement](Iberian_Recruitment)
 

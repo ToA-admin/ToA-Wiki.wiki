@@ -19,6 +19,5 @@ Skilled craftsmen are also to be found here, capable of making larger weapons to
 
 ### Effects:
 
- - Allows recruitment of [Phoenician Archers](phoenician_archer) (in Africa)
  - Allows recruitment of [Slingers](carthaginian_slinger)
 
