@@ -17,5 +17,6 @@ Militia Barracks have better facilities to train and house semi-regular soldiery
 ### Effects:
 
  - Allows recruitment of [Italic Spearmen](italic_spearman)
- - Allows recruitment of [Samnite Spearmen](samnite_spearman) ([Samnites](samnites)) ([Samnites](samnites)) 
+ - Allows recruitment of [Samnite Spearmen](samnite_spearman) ([Samnites](samnites))
+ - Allows recruitment of [Hoplites](greek_hoplite) ([Etruscans](etruscans))
 

@@ -17,11 +17,6 @@ This Temple can be improved as the settlement grows in size and importance.
  - [Etruscans](etruscans)
 
 
-### Requirements:
-
- - [Allied Polity](italic_integrated_city)
-
-
 ### Effects:
 
  - +15% Happiness

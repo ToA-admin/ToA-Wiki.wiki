@@ -17,11 +17,6 @@ This Temple can be improved as the settlement grows in size and importance.
  - [Etruscans](etruscans)
 
 
-### Requirements:
-
- - [Roman Polity](italic_industrial_city)
-
-
 ### Effects:
 
  - +20% Happiness

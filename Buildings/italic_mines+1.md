@@ -20,7 +20,7 @@ The wealth extracted by these mines is more than enough to make a handsome profi
 
 ### Requirements:
 
- - silver_or_gold silver_or_gold
+ - Silver or Gold
 
 ### Effects:
 

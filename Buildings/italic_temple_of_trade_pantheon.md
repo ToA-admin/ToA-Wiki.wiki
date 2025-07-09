@@ -15,11 +15,6 @@ Religion also makes a people feel happy and content to know that the Gods are ho
  - [Etruscans](etruscans)
 
 
-### Requirements:
-
- - [Core Polity](italic_core_city)
-
-
 ### Effects:
 
  - +25% Happiness

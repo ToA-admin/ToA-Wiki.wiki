@@ -19,7 +19,8 @@ The men trained here are citizen-warriors: they have a real stake in the communi
 ### Effects:
 
  - Allows recruitment of [Italic Spearmen](italic_spearman)
- - Allows recruitment of [Samnite Spearmen](samnite_spearman) ([Samnites](samnites)) ([Samnites](samnites)) 
- - Allows recruitment of [Swordsmen Maniple](italic_swordsman) ([Samnites](samnites)) ([Samnites](samnites)) 
+ - Allows recruitment of [Samnite Spearmen](samnite_spearman) ([Samnites](samnites))
+ - Allows recruitment of [Swordsmen Maniple](italic_swordsman) ([Samnites](samnites))
+ - Allows recruitment of [Hoplites](greek_hoplite) ([Etruscans](etruscans))
  - Allows recruitment of [King's Guards](etruscan_kings_guard) ([Etruscans](etruscans))
 
