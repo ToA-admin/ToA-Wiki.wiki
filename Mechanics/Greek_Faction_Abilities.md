@@ -8,5 +8,5 @@ Each Greek faction ([Sparta](greek_cities), [Athens](athens), [Thebes](thebes), 
 - [Corinth](corinth): Isthmian Games provide 5.000 denarii in Corinth every 2 years.
 - [Argos](argos): [Ergasterion](workshop) building provides +10% trade and +1 melee weapons and armour upgrades.
 - [Eretria](eretria): buildings in Eretria are 34% faster to complete.
-- [Syracuse](syracuse): [Grain Market](grain_market) (requires [Port](port)) provides +10% trade and +10% population growth.
+- [Syracuse](syracuse): [Grain Market](grain_market) (requires [Port](port)) provides +10% trade and +1% population growth.
 - [Pergamon](pergamon): [Library of Pergamon](library_pergamon) provides a free [Ludus Magna](ludus_magnus) in Pergamon from the start of the campaign.

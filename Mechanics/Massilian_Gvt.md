@@ -7,12 +7,12 @@ The [Massilians](massilia) have access to the [Oligarchy](hinterland_military_ru
   - +10% Law
 - [Democracy](hinterland_civilian_rule) (global):
   - +10% Happiness
-  - +10% Growth
+  - +1% Growth
 
 - [Integration Policy](loose_law) (local):
   - +10% Trade
   - +10% Happiness
-  - +10% Growth
+  - +1% Growth
 - [Isolation Policy](strict_law) (local):
   - -10% Trade
   - -10% Happiness

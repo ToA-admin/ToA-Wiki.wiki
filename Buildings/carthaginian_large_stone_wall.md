@@ -1,0 +1,28 @@
+# Large Stone Wall
+
+![](Buildings/Images/eastern_large_stone_wall.PNG)
+
+| 3200 denarii | 5 turns | Large City | Upgrades to [Epic Stone Wall](carthaginian_epic_stone_wall) |
+|------|------|------------------|---------------------|
+
+Large stone walls are substantial with strong towers and gatehouses. Even organised enemies will have a hard time scaling them or breaking into the city and will need time and specialised siege equipment to succeed.
+
+Improving the walls also adds grain stores to extend the time a settlement can resist a siege. The wall is, however, expensive and time consuming to construct. Usually only prestigious or rich towns are worth protecting, they are monuments to the governors who build them!
+
+
+### Available to:
+
+ - [Council of Carthage](carthage)
+ - [Hannonian Dynasty](carthage_hannonian)
+ - [Barcid Dynasty](carthage_barcid)
+ - [Magonid Dynasty](carthage_magonid)
+ - [Numidia](numidia)
+
+
+### Effects:
+
+ - Upgraded Walls
+ - Upgraded Towers
+ - Upgraded Gatehouse
+ - Upgraded Gateway
+
