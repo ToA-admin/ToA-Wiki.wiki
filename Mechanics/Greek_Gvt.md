@@ -11,7 +11,7 @@ Rule by a single king, where authority passes through noble blood and power rest
 ### Effects:
 
 - Royal Guard: 2 [Royal Guard](greek_royal_guard) units and 1 [Royal Cavalry](greek_royal_guard_cavalry) available at all times. Gain 1 extra unit for every 4 settlements you own. These units appear in the capital, and will reappear there when they are destroyed (at a maximum rate of 1 unit of each type per turn).
-- [Royal Barracks](royal_barracks): +2 experience for every infantry unit recruited in the settlement.
+- [Royal Barracks](greek_royal_barracks): +2 experience for every infantry unit recruited in the settlement.
 - An army of dissidents appears at the start of the campaign near the capital.
 
 ## Oligarchy
@@ -20,8 +20,8 @@ A council of the wealthiest and most influential citizens governs, favouring sta
 
 ### Effects:
 
-- [Merchant Colony](merchant_colony) (requires [Port](port)): +15% trade and +0.5% population growth in the settlement.
-- [Mercenary Recruitment Office](mercenary_field): allows the recruitment and retraining of local mercenaries in the settlement.
+- [Merchant Colony](greek_merchant_colony) (requires [Port](greek_port)): +15% trade and +0.5% population growth in the settlement.
+- [Mercenary Recruitment Office](greek_mercenary_field): allows the recruitment and retraining of local mercenaries in the settlement.
 
 ## Democracy
 
@@ -29,7 +29,7 @@ Every free citizen has a voice in the assembly, where debate and vote determine 
 
 ### Effects:
 
-- [Bouleuterion](assembly_house): +10% hapiness and +2 morale for all units recruited in the settlement.
+- [Bouleuterion](greek_assembly_house): +10% hapiness and +2 morale for all units recruited in the settlement.
 - The following units cost half to maintain:
   - [Peasants](greek_peasant)
   - [Militia Hoplites](greek_hoplite_militia)

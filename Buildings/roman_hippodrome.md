@@ -29,6 +29,6 @@ The Hippodrome becomes even more useful after the reforms of Marius take effect,
 ### Effects:
 
  - Allows recruitment of [Equites](roman_light_cavalry) (Exp 2) (without [Legion Reforms](Legion_Reforms)) 
- - Allows recruitment of [Sarmatian Auxilia](sarmatian_auxilia) hidden_resource sarmatians_available
+ - Allows recruitment of [Sarmatian Auxilia](sarmatian_auxilia) (with [Imperial Reforms](Imperial_Reforms)) (in Chersonesos)
  - Allows Staging Races
 

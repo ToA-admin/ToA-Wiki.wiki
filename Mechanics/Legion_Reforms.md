@@ -18,7 +18,7 @@ The Romans can no longer recruit their starter units:
 
 They however gain access to the pre-marian legions. These consist of 4 units of [Hastati](roman_hastati), 4 units of [Principes](roman_principes) and 2 units of [Triarii](roman_triarii). When a new legion can be recruited, the player receives a prompt asking if they want to recruit it in their capital. This action costs 500 population and 4.000 denarii.
 
-Legion units cannot be retrained - instead, they replenish a small percentage of their numbers (15 - 22.5%) if they end the turn in a settlement that has both the [Allied Polity](integrated_city) and [City Barracks](city_barracks) buildings.
+Legion units cannot be retrained - instead, they replenish a small percentage of their numbers (15 - 22.5%) if they end the turn in a settlement that has both the [Allied Polity](roman_integrated_city) and [City Barracks](roman_city_barracks) buildings.
 
 Each roman faction has access to 1 legion only (gains access to a 2nd one if over 10 settlements are controlled). If the faction has 1 legion and all the units are destroyed, it can recruit a new one. Similarly, if it has 2 legions and the existing units can only complete 1 legion with none left to spare, it can recruit a new legion as well.
 

@@ -27,8 +27,8 @@ Any troops trained in this city will be equipped to the highest standard possibl
 
 ### Effects:
 
- - Allows recruitment of [Cataphracts](roman_cataphract) hidden_resource cataphracts_available
- - Allows recruitment of [Cataphract Archers](roman_cataphract_archer) hidden_resource cataphracts_available
+ - Allows recruitment of [Cataphracts](roman_cataphract) (with [Imperial Reforms](Imperial_Reforms)) (in Antioch)
+ - Allows recruitment of [Cataphract Archers](roman_cataphract_archer) (with [Imperial Reforms](Imperial_Reforms)) (in Antioch)
  - +2 Light Weapons Upgrade
  - +2 Heavy Weapons Upgrade
  - +2 Missile Weapons Upgrade

@@ -20,6 +20,9 @@ This Temple can be improved as the settlement grows in size and importance.
  - [S.P.Q.R.](romans_senate)
  - [Roman Empire](roman_empire)
 
+### Requirements:
+
+ - [Roman Polity](roman_industrial_city)
 
 ### Effects:
 

@@ -26,5 +26,5 @@ When an enemy of Rome has been thoroughly vanquished, an opportunity arises. The
 
 ### Effects:
 
- - Allows recruitment of [Auxilia Group I](roman_aux_group_i) (needs [Roman Polity](roman_industrial_city)) not is_player
+ - Allows recruitment of [Auxilia Group I](roman_aux_group_i) (with [Legion Reforms](Legion_Reforms)) (without [Roman Polity](roman_industrial_city))
 

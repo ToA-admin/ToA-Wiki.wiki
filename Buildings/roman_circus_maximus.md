@@ -22,7 +22,7 @@ It is, however, the Races that make this building popular, as these are fast, dr
 ### Requirements:
 
  - [Roman Polity](industrial_city)
- - hidden_resource rome
+ - In Rome
 
 ### Effects:
 

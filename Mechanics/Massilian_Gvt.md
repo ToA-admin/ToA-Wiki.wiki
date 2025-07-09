@@ -1,19 +1,19 @@
 # Massilian Government
 
-The [Massilians](massilia) have access to the [Oligarchy](hinterland_military_rule) and [Democracy](hinterland_civilian_rule) global policies as well as local [Integration](loose_law) or [Isolation](strict_law) policies. The two options of each type are opposed and cannot simultaneously be in place. Here are their effects:
+The [Massilians](massilia) have access to the [Oligarchy](greek_military_rule) and [Democracy](greek_civilian_rule) global policies as well as local [Integration](greek_loose_law) or [Isolation](greek_strict_law) policies. The two options of each type are opposed and cannot simultaneously be in place. Here are their effects:
 
-- [Oligarchy](hinterland_military_rule) (global):
+- [Oligarchy](greek_military_rule) (global):
   - +20% Trade
   - +10% Law
-- [Democracy](hinterland_civilian_rule) (global):
+- [Democracy](greek_civilian_rule) (global):
   - +10% Happiness
   - +1% Growth
 
-- [Integration Policy](loose_law) (local):
+- [Integration Policy](greek_loose_law) (local):
   - +10% Trade
   - +10% Happiness
   - +1% Growth
-- [Isolation Policy](strict_law) (local):
+- [Isolation Policy](greek_strict_law) (local):
   - -10% Trade
   - -10% Happiness
   - +10% Law

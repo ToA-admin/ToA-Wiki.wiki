@@ -32,6 +32,5 @@ These barracks are the home to the prideful Praetorian Guard.
  - Allows recruitment of [Militia Hoplites](greek_hoplite_militia) (without [Legion Reforms](Legion_Reforms)) 
  - Allows recruitment of [Latin Citizen Infantry](latin_infantry) (Exp 1) (without [Legion Reforms](Legion_Reforms)) 
  - Allows recruitment of [Town Watch](roman_city_militia) (with [Legion Reforms](Legion_Reforms)) 
- - Allows recruitment of [Legion](marian_legion) (needs [Roman Polity](roman_industrial_city)) (with [Marian Reforms](Marian_Reforms), not [Imperial Reforms](Imperial_Reforms)) is_player
- - Allows recruitment of [Legion](imperial_legion) (needs [Roman Polity](roman_industrial_city)) (with [Imperial Reforms](Imperial_Reforms)) is_player
-
+ - Allows recruitment of a [Legion](Marian_Reforms) (needs [Roman Polity](roman_industrial_city)) (with [Marian Reforms](Marian_Reforms), not [Imperial Reforms](Imperial_Reforms)) 
+ - Allows recruitment of a [Legion](Imperial_Reforms) (needs [Roman Polity](roman_industrial_city)) (with [Imperial Reforms](Imperial_Reforms))

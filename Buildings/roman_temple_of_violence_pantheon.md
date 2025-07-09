@@ -22,7 +22,6 @@ Religion always makes a people feel happy and content to know that the Gods are 
 ### Requirements:
 
  - [Core Polity](roman_core_city)
- - [Roman Polity](industrial_city)
 
 
 ### Effects:

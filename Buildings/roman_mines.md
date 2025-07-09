@@ -24,7 +24,7 @@ Where gold and silver are to be found, mining is sure to be a priority of the la
 ### Requirements:
 
  - [Subjugated Polity](occupied_settlement)
- - silver_or_gold 
+ - Silver or Gold
 
 ### Effects:
 

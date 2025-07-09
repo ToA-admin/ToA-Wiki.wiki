@@ -26,6 +26,6 @@ Under greater control from the republic, it has now become possible for Rome to 
 
 ### Effects:
 
- - Allows recruitment of [Auxilia Group I](roman_aux_group_i) (needs [Roman Polity](roman_industrial_city)) not is_player
- - Allows recruitment of [Auxilia Group II](roman_aux_group_ii) (needs [Roman Polity](roman_industrial_city)) not is_player
+ - Allows recruitment of [Auxilia Group I](roman_aux_group_i) (with [Legion Reforms](Legion_Reforms)) (without [Roman Polity](roman_industrial_city))
+ - Allows recruitment of [Auxilia Group II](roman_aux_group_ii) (with [Legion Reforms](Legion_Reforms)) (without [Roman Polity](roman_industrial_city))
 

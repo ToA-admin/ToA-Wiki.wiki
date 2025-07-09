@@ -23,7 +23,6 @@ This Shrine can be improved as the settlement grows in size and importance.
 
 ### Requirements:
 
- - [Roman Polity](industrial_city)
  - No other temples in the settlement
 
 ### Effects:

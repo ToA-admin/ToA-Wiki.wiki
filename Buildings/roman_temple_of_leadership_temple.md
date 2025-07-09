@@ -24,7 +24,6 @@ This Temple can be improved as the settlement grows in size and importance.
 ### Requirements:
 
  - [Aligned Polity](roman_annexed_settlement)
- - [Roman Polity](industrial_city)
 
 
 ### Effects:

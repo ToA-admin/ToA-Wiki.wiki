@@ -25,7 +25,7 @@ There's always an excuse to put on some kind of show too: games to influence loc
 
  - [Great Forum](roman_great_forum)
  - [Roman Polity](industrial_city)
- - hidden_resource rome
+ - In Rome
 
 ### Effects:
 

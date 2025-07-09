@@ -18,6 +18,9 @@ Religion always makes a people feel happy and content to know that the Gods are 
  - [S.P.Q.R.](romans_senate)
  - [Roman Empire](roman_empire)
 
+### Requirements:
+
+ - [Core Polity](roman_core_city)
 
 ### Effects:
 

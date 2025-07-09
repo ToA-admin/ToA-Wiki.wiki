@@ -4,8 +4,8 @@
 
 The Iberian factions ([Lusitani](spain), [Celtiberi](celtiberi) and [Turdetani](turdetani)) can recruit units through two methods:
 
-- Recruit Local Troops: available at the [Barracks](muster_field) building, provides 2-6 units (depending on settlement level) at the cost of 150 people per unit and 600 denarii. Puts the settlement on a 2 turn cooldown.
-- Levy Settlement: available at the [Barracks](muster_field) building, provides 4-12 units (depending on settlement level) at the cost of 150 people per unit and 1500 denarii. Puts the settlement on a 10 turn cooldown.
+- Recruit Local Troops: available at the [Barracks](celtic_muster_field) building, provides 2-6 units (depending on settlement level) at the cost of 150 people per unit and 600 denarii. Puts the settlement on a 2 turn cooldown.
+- Levy Settlement: available at the [Barracks](celtic_muster_field) building, provides 4-12 units (depending on settlement level) at the cost of 150 people per unit and 1500 denarii. Puts the settlement on a 10 turn cooldown.
 
 In both cases, the units that appear depend on the buildings present in the settlement. If the settlement does not have stables of any level, no cavalry units will appear (same goes for missile units and practice ranges). On the other hand, if the settlement has better recruitment facilities better units are more likely to appear (with more experience as well).
 
