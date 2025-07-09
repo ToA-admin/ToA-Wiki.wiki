@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/eastern_temple_of_healing_awesome_temple.PNG)
 
-| 3200 denarii | 5 turns | Large City | Upgrades to [Temple of Healing Pantheon](carthaginian_temple_of_healing_pantheon) |
-|------|------|------------------|---------------------|
+| 3200 denarii | 5 turns | Large City |
+|------|------|------------------|
 
 This Awesome Temple is dedicated to Eshmun, the God of Medicine and of Healing. He is the son of Sydyk and a worthy patron. 
 

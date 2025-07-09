@@ -544,7 +544,21 @@ for building in buildings:
                 if not upgrade_name:
                     upgrade_name = find_line_text("{" + building[6] + "}", text_lines)
                 upgrade_name = ' '.join(upgrade_name.split()[1:]).strip()
-                this_building = this_building.replace("UPGRADE", "[" + upgrade_name + "](" + culture[0] + '_' + building[6] + ')')
+
+                upgrade_building = None
+                for b in buildings:
+                    if b[0] == building[6]:
+                        upgrade_building = b
+                upgrade_present = False
+                if culture[0] in upgrade_building[1]:
+                    upgrade_present = True
+                for faction in culture[1]:
+                    if faction in upgrade_building[1]:
+                        upgrade_present = True
+                if upgrade_present:
+                    this_building = this_building.replace("UPGRADE", "[" + upgrade_name + "](" + culture[0] + '_' + building[6] + ')')
+                else:
+                    this_building = this_building.replace(" Upgrades to UPGRADE |", '').replace("---------------------|", '')
 
             else:
                 this_building = this_building.replace(" Upgrades to UPGRADE |", '').replace("---------------------|", '')
@@ -579,7 +593,7 @@ for building in buildings:
             # TO DO: Effects
             eff_list = []
             for eff in building[2]:
-                if building[0] == 'army_barracks' and culture[0] == 'roman':
+                if building[0] == 'army_barracks' and culture[0] == 'carthaginian':
                     print("here")
                 eff = eff.split("requires")
                 cap = eff[0].strip()
@@ -597,14 +611,15 @@ for building in buildings:
                         if not factions_requirement(culture, req) == []:
                                 faction_approved = True
                                 all_factions = True
-                                for faction in culture[0]:
-                                    if not faction in factions_requirement(culture, req):
-                                        all_factions = False
-                                if not all_factions:
-                                    cap_text += ' ('
-                                    for faction in factions_requirement(culture, req):
-                                        cap_text += translate_faction_name(faction) + ', '
-                                    cap_text = cap_text[:-2] + ')'
+                                if not culture[0] in factions_requirement(culture, req):
+                                    for faction in culture[1]:
+                                        if not faction in factions_requirement(culture, req):
+                                            all_factions = False
+                                    if not all_factions:
+                                        cap_text += ' ('
+                                        for faction in factions_requirement(culture, req):
+                                            cap_text += '[' + translate_faction_name(faction) +'](' + faction + '), '
+                                        cap_text = cap_text[:-2] + ')'
                                 req = re.sub(r'factions\s*\{[^}]*\}\s*(and\s*)?', '', req)
 
                     if cap.strip().startswith('recruit '):

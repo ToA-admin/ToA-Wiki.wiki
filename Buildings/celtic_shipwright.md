@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/celtic_shipwright.PNG)
 
-| 1600 denarii | 3 turns | Minor City | Upgrades to [Dockyard](celtic_dockyard) |
-|------|------|------------------|---------------------|
+| 1600 denarii | 3 turns | Minor City |
+|------|------|------------------|
 
 A shipwright can build the warships needed for a strong fleet, while the improved port facilities allow more goods to be landed at and forwarded from the settlement.
 

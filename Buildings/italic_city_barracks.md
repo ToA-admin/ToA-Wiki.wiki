@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/italic_city_barracks.PNG)
 
-| 2400 denarii | 4 turns | Minor City | Upgrades to [Army Barracks](italic_army_barracks) |
-|------|------|------------------|---------------------|
+| 2400 denarii | 4 turns | Minor City |
+|------|------|------------------|
 
 A City Barracks is a major building in any town, allowing many troops to be trained here. It is a symbol of the military might of the state, and a vital part of the army's support structure.
 
@@ -19,7 +19,7 @@ The men trained here are citizen-warriors: they have a real stake in the communi
 ### Effects:
 
  - Allows recruitment of [Italic Spearmen](italic_spearman)
- - Allows recruitment of [Samnite Spearmen](samnite_spearman) (Samnites) ([Samnites](samnites)) 
- - Allows recruitment of [Swordsmen Maniple](italic_swordsman) (Samnites) ([Samnites](samnites)) 
+ - Allows recruitment of [Samnite Spearmen](samnite_spearman) ([Samnites](samnites)) ([Samnites](samnites)) 
+ - Allows recruitment of [Swordsmen Maniple](italic_swordsman) ([Samnites](samnites)) ([Samnites](samnites)) 
  - Allows recruitment of [King's Guards](etruscan_kings_guard) ([Etruscans](etruscans))
 

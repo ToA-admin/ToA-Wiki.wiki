@@ -18,7 +18,7 @@ Having such elite cavalry at Carthage's disposal, it would be insane not to plac
 
 ### Requirements:
 
- - is_player hidden_resource player_capital hidden_resource can_propose_sacred_band_general
+ - [Sacred Band Cavalry](Carthaginian_Laws) has been created
 
 ### Effects:
 

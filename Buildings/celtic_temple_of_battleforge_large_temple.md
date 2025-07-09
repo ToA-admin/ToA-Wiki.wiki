@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/barbarian_temple_of_battleforge_large_temple.PNG)
 
-| 1600 denarii | 3 turns | Minor City | Upgrades to [Temple of Battleforge Awesome Temple](celtic_temple_of_battleforge_awesome_temple) |
-|------|------|------------------|---------------------|
+| 1600 denarii | 3 turns | Minor City |
+|------|------|------------------|
 
 This Sacred Circle is dedicated to Teutatis, the Gallic war god. All peoples need to be inspired in times of war, and he sets a fine example for warriors.
 

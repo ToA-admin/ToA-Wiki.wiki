@@ -18,6 +18,6 @@ Horses are far too valuable to be used for farming (oxen, donkeys and slaves are
 
 ### Effects:
 
- - Allows recruitment of [Etruscan Riders](etruscan_riders) (Etruscans) ([Etruscans](etruscans)) 
+ - Allows recruitment of [Etruscan Riders](etruscan_riders) ([Etruscans](etruscans)) ([Etruscans](etruscans)) 
  - Allows recruitment of [Militia Cavalry](italic_militia_cavalry) ([Samnites](samnites))
 

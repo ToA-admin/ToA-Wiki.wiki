@@ -15,9 +15,6 @@ The Hannonian Family has conquered too much, and is causing instability and inse
  - [Magonid Dynasty](carthage_magonid)
 
 
-### Requirements:
-
- - is_player hidden_resource player_capital hidden_resource not_hannonian_help
 
 ### Effects:
 

@@ -18,7 +18,8 @@ Adopting a policy of hands off lawmaking may seem like a foolish direction, thou
 
 ### Requirements:
 
- - no_other_loose_strict_law is_player not hidden_resource poeni
+ - Not in Africa
+ - No [Draconian Law Code](carthaginian_strict_law)
 
 ### Effects:
 

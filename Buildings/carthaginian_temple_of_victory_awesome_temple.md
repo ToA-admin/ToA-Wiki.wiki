@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/eastern_temple_of_victory_awesome_temple.PNG)
 
-| 3200 denarii | 5 turns | Large City | Upgrades to [Temple of Victory Pantheon](carthaginian_temple_of_victory_pantheon) |
-|------|------|------------------|---------------------|
+| 3200 denarii | 5 turns | Large City |
+|------|------|------------------|
 
 This Awesome Temple is dedicated to Rasap, the God of warfare and honour. His rage fuels the mighty carthaginian armies. 
 

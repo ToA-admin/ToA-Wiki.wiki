@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/eastern_temple_of_governors_awesome_temple.PNG)
 
-| 3200 denarii | 5 turns | Large City | Upgrades to [Temple of Governors Pantheon](carthaginian_temple_of_governors_pantheon) |
-|------|------|------------------|---------------------|
+| 3200 denarii | 5 turns | Large City |
+|------|------|------------------|
 
 This Awesome Temple is dedicated to Sydyk, the God of law and justice. He is worshipped for he brings stability and order to the world. 
 

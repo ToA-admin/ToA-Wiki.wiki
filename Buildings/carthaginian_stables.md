@@ -21,7 +21,7 @@ Horses are far too valuable to be used for farming (oxen, donkeys and slaves are
 
 ### Effects:
 
- - Allows recruitment of [Cavalry Mercenaries](carthage_cav) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) is_player hidden_resource carthage_recruitment_available not hidden_resource poeni
- - Allows recruitment of [African Cavalry](african_cavalry) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) hidden_resource poeni
- - Allows recruitment of [Numidian Cavalry](allied_numidian_cavalry) (Numidia) 
+ - Allows recruitment of [Cavalry Mercenaries](Carthaginian_Mercenary_System) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) (unless in Africa)
+ - Allows recruitment of [African Cavalry](african_cavalry) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) (in Africa)
+ - Allows recruitment of [Numidian Cavalry](allied_numidian_cavalry) ([Numidia](numidia)) 
 

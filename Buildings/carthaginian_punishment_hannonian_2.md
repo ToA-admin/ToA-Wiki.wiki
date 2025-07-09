@@ -15,9 +15,6 @@ The Hannonian Family has too much money, and is causing instability and insecuri
  - [Magonid Dynasty](carthage_magonid)
 
 
-### Requirements:
-
- - is_player hidden_resource player_capital hidden_resource punishment_hannonian_2
 
 ### Effects:
 

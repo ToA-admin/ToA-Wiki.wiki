@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/celtic_sewers.PNG)
 
-| 800 denarii | 2 turns | Large Town | Upgrades to [Public Baths](celtic_baths) |
-|------|------|------------------|---------------------|
+| 800 denarii | 2 turns | Large Town |
+|------|------|------------------|
 
 
 

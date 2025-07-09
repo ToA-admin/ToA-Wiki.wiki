@@ -24,5 +24,5 @@ Militia Barracks have better facilities to train and house semi-regular soldiery
 ### Effects:
 
  - Allows recruitment of [Militia Hoplites](greek_hoplite_militia) 
- - Allows recruitment of [Militia Hoplites](greek_hoplite_militia) (Sparta, Thebes, Corinth, Syracuse, Athens, Eretria, Argos, Pergamon, Massilia) 
+ - Allows recruitment of [Militia Hoplites](greek_hoplite_militia) 
 

@@ -29,7 +29,7 @@ Militarily, the improvements in ship-building usually lead to better ship-handli
 
  - Allows recruitment of [Bireme](naval_bireme)
  - Allows recruitment of [Trireme](naval_trireme)
- - Allows recruitment of [Massilian Sailors](massilian_sailors) (Massilia) ([Massilia](massilia)) 
+ - Allows recruitment of [Massilian Sailors](massilian_sailors) ([Massilia](massilia)) ([Massilia](massilia)) 
  - +2 Trade Fleet
  - +5% Trade hidden_resource player_capital hidden_resource own_cyrene hidden_resource colony_cyrene
  - +5% Trade hidden_resource player_capital hidden_resource own_messana hidden_resource colony_messana

@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/celtic_smiths_workshop.PNG)
 
-| 2400 denarii | 4 turns | Minor City | Upgrades to [Foundry](celtic_foundry) |
-|------|------|------------------|---------------------|
+| 2400 denarii | 4 turns | Minor City |
+|------|------|------------------|
 
 A weaponsmith produces superb weaponry. His work is highly valued by military men - a well-made can sword often mean the difference between life and death! His skills ensure that any warriors from this settlement will be formidable indeed!
 

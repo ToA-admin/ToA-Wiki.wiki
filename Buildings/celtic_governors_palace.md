@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/celtic_governors_palace.PNG)
 
-| 1600 denarii | 3 turns | Large Town | Upgrades to [Pro-Consul's Palace](celtic_proconsuls_palace) |
-|------|------|------------------|---------------------|
+| 1600 denarii | 3 turns | Large Town |
+|------|------|------------------|
 
 The High King's Hall is needed for a celtic settlement to reach its full potential. The home of a truly mighty leader draws to it all the skilled artisans and traders needed to make a successful town in its shadow.
 

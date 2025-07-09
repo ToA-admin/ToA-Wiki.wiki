@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/roman_dockyard.PNG)
 
-| 3200 denarii | 5 turns | Large City | Upgrades to [Cothon](greek_cothon) |
-|------|------|------------------|---------------------|
+| 3200 denarii | 5 turns | Large City |
+|------|------|------------------|
 
 A Dockyard has the equipment and skilled craftsmen needed to construct the largest and most advanced warships afloat, while the port can speedily handle many merchant vessels.
 
@@ -32,7 +32,7 @@ By reputation, Greeks remain the finest sailors in the world, and their naval ar
  - Allows recruitment of [Bireme](naval_bireme)
  - Allows recruitment of [Trireme](naval_trireme)
  - Allows recruitment of [Quinquireme](naval_quinquireme)
- - Allows recruitment of [Massilian Sailors](massilian_sailors) (Massilia) ([Massilia](massilia)) 
+ - Allows recruitment of [Massilian Sailors](massilian_sailors) ([Massilia](massilia)) ([Massilia](massilia)) 
  - +3 Trade Fleet
  - +5% Trade hidden_resource player_capital hidden_resource own_cyrene hidden_resource colony_cyrene
  - +5% Trade hidden_resource player_capital hidden_resource own_messana hidden_resource colony_messana

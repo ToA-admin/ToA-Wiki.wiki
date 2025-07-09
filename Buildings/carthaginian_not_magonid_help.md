@@ -15,9 +15,6 @@ The Magonid Family has conquered too much, and is causing instability and insecu
  - [Barcid Dynasty](carthage_barcid)
 
 
-### Requirements:
-
- - is_player hidden_resource player_capital hidden_resource not_magonid_help
 
 ### Effects:
 

@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/eastern_temple_of_forge_awesome_temple.PNG)
 
-| 3200 denarii | 5 turns | Large City | Upgrades to [Temple of Forge Pantheon](carthaginian_temple_of_forge_pantheon) |
-|------|------|------------------|---------------------|
+| 3200 denarii | 5 turns | Large City |
+|------|------|------------------|
 
 This Awesome Temple is dedicated to Chusor, the God of Metalworkers and Smiths. In this aspect he is celebrated for his weapon-making skills, and is said to have invented iron. 
 

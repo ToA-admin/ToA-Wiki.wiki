@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/celtic_forum.PNG)
 
-| 2400 denarii | 4 turns | Minor City | Upgrades to [Great Forum](celtic_great_forum) |
-|------|------|------------------|---------------------|
+| 2400 denarii | 4 turns | Minor City |
+|------|------|------------------|
 
 Trade flourishes where it is encouraged. The Great Market is a meeting place as much as a trading centre, and almost anything can be bought here, when the price is right. 
 

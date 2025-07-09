@@ -18,7 +18,8 @@ Carthage has always maintained a status of maritime trade dominance, actively co
 
 ### Requirements:
 
- - no_other_import_export is_player not hidden_resource poeni
+ - Not in Africa
+ - No [Export Focus](carthaginian_export)
 
 ### Effects:
 

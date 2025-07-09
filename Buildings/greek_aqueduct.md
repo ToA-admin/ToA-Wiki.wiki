@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/roman_aqueduct.PNG)
 
-| 3200 denarii | 5 turns | Large City | Upgrades to [City Plumbing](greek_city_plumbing) |
-|------|------|------------------|---------------------|
+| 3200 denarii | 5 turns | Large City |
+|------|------|------------------|
 
 The aqueduct supplies fresh, clean water to the city throughout the year. Apart from that used for drinking and washing, there is usually enough left over for public fountains and gardens as well. 
 

@@ -15,9 +15,6 @@ The Hannonian Family has too many armies, and is causing instability and insecur
  - [Magonid Dynasty](carthage_magonid)
 
 
-### Requirements:
-
- - is_player hidden_resource player_capital hidden_resource punishment_hannonian_1
 
 ### Effects:
 

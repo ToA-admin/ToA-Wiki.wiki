@@ -20,9 +20,9 @@ Militia Barracks have better facilities to train and house semi-regular soldiery
 ### Effects:
 
  - Allows recruitment of [Town Militia](carthaginian_city_militia)
- - Allows recruitment of [Conscript Settlement](carthage_conscription) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) is_player hidden_resource carthage_recruitment_available not hidden_resource poeni
- - Allows recruitment of [Infantry Mercenaries](carthage_inf) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) is_player hidden_resource carthage_recruitment_available not hidden_resource poeni
- - Allows recruitment of [Mixed Mercenaries](carthage_mix) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) is_player hidden_resource carthage_recruitment_available not hidden_resource poeni
- - Allows recruitment of [African Infantry](african_infantry) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) hidden_resource poeni
+ - Allows recruitment of [Conscript Settlement](Carthaginian_Mercenary_System) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) (unless in Africa)
+ - Allows recruitment of [Infantry Mercenaries](Carthaginian_Mercenary_System) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) (unless in Africa)
+ - Allows recruitment of [Mixed Mercenaries](Carthaginian_Mercenary_System) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) (unless in Africa)
+ - Allows recruitment of [African Infantry](african_infantry) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) (in Africa)
  - Allows recruitment of [Numidian Infantry](numidian_infantry) ([Numidia](numidia))
 

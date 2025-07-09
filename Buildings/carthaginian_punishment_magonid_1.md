@@ -15,9 +15,6 @@ The Magonid Family has too many armies, and is causing instability and insecurit
  - [Barcid Dynasty](carthage_barcid)
 
 
-### Requirements:
-
- - is_player hidden_resource player_capital hidden_resource punishment_magonid_1
 
 ### Effects:
 

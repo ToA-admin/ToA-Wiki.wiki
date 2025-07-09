@@ -25,10 +25,10 @@ The Palace allows further development to continue in the settlement around it, a
 
 ### Effects:
 
- - -34% Time when building military buildings (Eretria) hidden_resource eretria
- - -34% Time when building temples (Eretria) hidden_resource eretria
- - -34% Time when building walls (Eretria) hidden_resource eretria
- - -34% Time when building civilian buildings (Eretria) hidden_resource eretria
+ - -34% Time when building military buildings ([Eretria](eretria)) hidden_resource eretria
+ - -34% Time when building temples ([Eretria](eretria)) hidden_resource eretria
+ - -34% Time when building walls ([Eretria](eretria)) hidden_resource eretria
+ - -34% Time when building civilian buildings ([Eretria](eretria)) hidden_resource eretria
  - Allows recruitment of [Peasants](greek_peasant)
  - Allows recruitment of [Request Barbarian Allies](massilia_request_barb) ([Massilia](massilia)) is_player hidden_resource can_request_help_barb
  - Allows the recruitment of Diplomats

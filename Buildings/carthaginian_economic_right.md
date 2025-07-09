@@ -18,7 +18,7 @@ Fostering a powerful social elite is a double edged sword, one that can provide 
 
 ### Requirements:
 
- - no_other_economic is_player not hidden_resource poeni
+ - No [State Administration](carthaginian_economic_left)
 
 ### Effects:
 

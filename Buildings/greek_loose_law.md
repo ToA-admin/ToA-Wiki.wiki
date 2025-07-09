@@ -15,11 +15,11 @@ Adopting a policy of integration of the local barbarian tribes can have its bene
 
 ### Requirements:
 
- - no_other_loose_strict_law is_player not hidden_resource poeni
+ - no_other_loose_strict_law is_player not (in Africa)
 
 ### Effects:
 
- - +10% Happiness (Massilia) 
- - +10% Trade (Massilia) 
- - +1.0% Growth (Massilia) 
+ - +10% Happiness ([Massilia](massilia)) 
+ - +10% Trade ([Massilia](massilia)) 
+ - +1.0% Growth ([Massilia](massilia)) 
 

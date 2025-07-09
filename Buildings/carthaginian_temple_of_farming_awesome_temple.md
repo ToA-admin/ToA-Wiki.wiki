@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/eastern_temple_of_farming_awesome_temple.PNG)
 
-| 3200 denarii | 5 turns | Large City | Upgrades to [Temple of Farming Pantheon](carthaginian_temple_of_farming_pantheon) |
-|------|------|------------------|---------------------|
+| 3200 denarii | 5 turns | Large City |
+|------|------|------------------|
 
 This Awesome Temple is dedicated to Tanit, the Queen of Heaven and Mother Goddess. Prayers are offered to her to ensure children, good harvests and tranquility in people's homes. She was Astarte to the Phoenicians, the original settlers of Carthage. 
 

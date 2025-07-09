@@ -18,6 +18,6 @@ This building can be upgraded further when the settlement grows.
 
 ### Effects:
 
- - Allows recruitment of [Etruscan Riders](etruscan_riders) (Exp 1) (Etruscans) ([Etruscans](etruscans)) 
+ - Allows recruitment of [Etruscan Riders](etruscan_riders) (Exp 1) ([Etruscans](etruscans)) ([Etruscans](etruscans)) 
  - Allows recruitment of [Militia Cavalry](italic_militia_cavalry) (Exp 1) ([Samnites](samnites))
 

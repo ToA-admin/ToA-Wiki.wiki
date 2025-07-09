@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/celtic_farms+2.PNG)
 
-| 2400 denarii | 4 turns | Minor City | Upgrades to [Farms+3](celtic_farms+3) |
-|------|------|------------------|---------------------|
+| 2400 denarii | 4 turns | Minor City |
+|------|------|------------------|
 
 
 

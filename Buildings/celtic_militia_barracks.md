@@ -21,5 +21,5 @@ The Meeting Hall can be improved as the settlement grows.
 
  - Allows recruitment of [Recruit Local Troops](iberian_recruitment) is_player hidden_resource iberian_recruitment_available
  - Allows recruitment of [Levy Settlement](iberian_conscription) is_player hidden_resource iberian_recruitment_available
- - Allows recruitment of [African Infantry](african_infantry) hidden_resource poeni
+ - Allows recruitment of [African Infantry](african_infantry) (in Africa)
 

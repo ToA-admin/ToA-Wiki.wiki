@@ -15,10 +15,6 @@ The Magonid Family has too much money, and is causing instability and insecurity
  - [Barcid Dynasty](carthage_barcid)
 
 
-### Requirements:
-
- - is_player hidden_resource player_capital hidden_resource punishment_magonid_2
-
 ### Effects:
 
  - Imposes fines on the Magonid Family

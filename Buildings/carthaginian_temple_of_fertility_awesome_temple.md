@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/eastern_temple_of_fertility_awesome_temple.PNG)
 
-| 3200 denarii | 5 turns | Large City | Upgrades to [Temple of Fertility Pantheon](carthaginian_temple_of_fertility_pantheon) |
-|------|------|------------------|---------------------|
+| 3200 denarii | 5 turns | Large City |
+|------|------|------------------|
 
 This Awesome Temple is dedicated to Dagon, the God of wheat and farming. He is attributed the invention of the plough. 
 

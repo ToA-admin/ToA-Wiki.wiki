@@ -16,9 +16,6 @@ Carthage is first and foremost a republic. The nation is ruled by its wealthy up
  - [Magonid Dynasty](carthage_magonid)
 
 
-### Requirements:
-
- - is_player hidden_resource player_capital
 
 ### Effects:
 

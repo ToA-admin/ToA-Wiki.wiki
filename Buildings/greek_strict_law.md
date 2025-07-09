@@ -15,16 +15,16 @@ Adopting a policy of isolation from the local barbarian tribes will certainly up
 
 ### Requirements:
 
- - no_other_loose_strict_law is_player not hidden_resource poeni
+ - no_other_loose_strict_law is_player not (in Africa)
 
 ### Effects:
 
- - -10% Trade (Massilia) 
- - +10% Law (Massilia) 
- - +2 Morale for troops recruited in the settlement (Massilia) 
- - -10% Happiness (Massilia) 
- - +1 Light Weapons Upgrade (Massilia) 
- - +1 Heavy Weapons Upgrade (Massilia) 
- - +1 Missile Weapons Upgrade (Massilia) 
- - +1 Armour Upgrade (Massilia) 
+ - -10% Trade ([Massilia](massilia)) 
+ - +10% Law ([Massilia](massilia)) 
+ - +2 Morale for troops recruited in the settlement ([Massilia](massilia)) 
+ - -10% Happiness ([Massilia](massilia)) 
+ - +1 Light Weapons Upgrade ([Massilia](massilia)) 
+ - +1 Heavy Weapons Upgrade ([Massilia](massilia)) 
+ - +1 Missile Weapons Upgrade ([Massilia](massilia)) 
+ - +1 Armour Upgrade ([Massilia](massilia)) 
 

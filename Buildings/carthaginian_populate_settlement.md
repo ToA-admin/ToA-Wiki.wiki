@@ -18,7 +18,7 @@ The intermixing of multiple cultures has been known to account for a number of p
 
 ### Requirements:
 
- - is_player not hidden_resource poeni
+ - Not in Africa
 
 ### Effects:
 

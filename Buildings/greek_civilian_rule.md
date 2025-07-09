@@ -19,6 +19,6 @@ The Democratic political system has its upsides and downsides for the state. Whi
 
 ### Effects:
 
- - +1.0% Growth (Massilia) 
- - +10% Happiness (Massilia) 
+ - +1.0% Growth ([Massilia](massilia)) 
+ - +10% Happiness ([Massilia](massilia)) 
 

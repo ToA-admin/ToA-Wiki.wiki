@@ -18,7 +18,7 @@ A rule predominantly by the state ensures a free class of peasants and an influx
 
 ### Requirements:
 
- - no_other_economic is_player not hidden_resource poeni
+ - No [Magnate Administration](carthaginian_economic_right)
 
 ### Effects:
 

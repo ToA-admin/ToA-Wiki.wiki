@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/barbarian_temple_of_battle_large_temple.PNG)
 
-| 1600 denarii | 3 turns | Minor City | Upgrades to [Temple of Battle Awesome Temple](celtic_temple_of_battle_awesome_temple) |
-|------|------|------------------|---------------------|
+| 1600 denarii | 3 turns | Minor City |
+|------|------|------------------|
 
 This Sacred Circle is dedicated to Bandua, the Lusitanian God of War, in his aspect of inspiring warriors in battle. Bandua is a particularly belligerent at striking down enemies, making him a worthy god for a fighting people.
 

@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/eastern_temple_of_violence_awesome_temple.PNG)
 
-| 3200 denarii | 5 turns | Large City | Upgrades to [Temple of Violence Pantheon](carthaginian_temple_of_violence_pantheon) |
-|------|------|------------------|---------------------|
+| 3200 denarii | 5 turns | Large City |
+|------|------|------------------|
 
 This Awesome Temple is dedicated to Reshef, the Carthaginian god of fire and lightning. He is an angry god, vengeful and strong. 
 

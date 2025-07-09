@@ -18,7 +18,7 @@ The sheer presence of the feared Sacred Band on a battlefield would make any ene
 
 ### Requirements:
 
- - is_player hidden_resource player_capital hidden_resource can_propose_sacred_band_divide
+ - [Sacred Band Bodyguards](Carthaginian_Laws) have been granted
 
 ### Effects:
 

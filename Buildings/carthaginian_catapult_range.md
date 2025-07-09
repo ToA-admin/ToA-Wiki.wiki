@@ -19,7 +19,7 @@ It is always better to attack an enemy from a distance, for then he cannot alway
 
 ### Effects:
 
- - Allows recruitment of [Missile Mercenaries](carthage_mis) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) is_player hidden_resource carthage_recruitment_available not hidden_resource poeni
+ - Allows recruitment of [Missile Mercenaries](Carthaginian_Mercenary_System) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) (unless in Africa)
  - Allows recruitment of [Slingers](numidian_slinger) ([Numidia](numidia))
  - Allows recruitment of [Numidian Archers](carthaginian_archer) ([Numidia](numidia))
  - Allows recruitment of [Onagers](carthaginian_onagers) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian))

@@ -19,6 +19,6 @@ The Oligarchic political system has its upsides and downsides for the state. Whi
 
 ### Effects:
 
- - +20% Trade (Massilia) 
- - +10% Law (Massilia) 
+ - +20% Trade ([Massilia](massilia)) 
+ - +10% Law ([Massilia](massilia)) 
 

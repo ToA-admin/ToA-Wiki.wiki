@@ -19,7 +19,7 @@ Archery is a skill that takes time and patience to perfect: the strength to use 
 
 ### Effects:
 
- - Allows recruitment of [Missile Mercenaries](carthage_mis) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) is_player hidden_resource carthage_recruitment_available not hidden_resource poeni
- - Allows recruitment of [Phoenician Archers](phoenician_archer) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) hidden_resource poeni
+ - Allows recruitment of [Missile Mercenaries](Carthaginian_Mercenary_System) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) (unless in Africa)
+ - Allows recruitment of [Phoenician Archers](phoenician_archer) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) (in Africa)
  - Allows recruitment of [Slingers](numidian_slinger) ([Numidia](numidia))
 

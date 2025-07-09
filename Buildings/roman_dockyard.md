@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/roman_dockyard.PNG)
 
-| 3200 denarii | 5 turns | Large City | Upgrades to [Cothon](roman_cothon) |
-|------|------|------------------|---------------------|
+| 3200 denarii | 5 turns | Large City |
+|------|------|------------------|
 
 A Dockyard has the equipment and skilled craftsmen needed to construct the largest and most advanced warships afloat, while the port can speedily handle many merchant vessels.
 

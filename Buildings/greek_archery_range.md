@@ -23,7 +23,7 @@ Archery is a skill that takes time and patience to perfect: the strength to use 
 
 ### Effects:
 
- - Allows recruitment of [Phoenician Archers](phoenician_archer) ([Sparta](greek_cities), [Athens](athens), [Pergamon](pergamon), [Eretria](eretria), [Argos](argos), [Thebes](thebes), [Corinth](corinth), [Syracuse](syracuse)) hidden_resource poeni
+ - Allows recruitment of [Phoenician Archers](phoenician_archer) ([Sparta](greek_cities), [Athens](athens), [Pergamon](pergamon), [Eretria](eretria), [Argos](argos), [Thebes](thebes), [Corinth](corinth), [Syracuse](syracuse)) (in Africa)
  - Allows recruitment of [Slingers](carthaginian_slinger) ([Massilia](massilia))
  - Allows recruitment of [Greek Peltasts](greek_peltast) 
  - Allows recruitment of [Archers](greek_archer)

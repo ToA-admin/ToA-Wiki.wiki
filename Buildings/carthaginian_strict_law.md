@@ -18,7 +18,8 @@ The first instinct of any autocrat, this strict policy ensures a populace cowed 
 
 ### Requirements:
 
- - no_other_loose_strict_law is_player not hidden_resource poeni
+ - Not in Africa
+ - No [Relaxed Law Code](carthaginian_loose_law)
 
 ### Effects:
 

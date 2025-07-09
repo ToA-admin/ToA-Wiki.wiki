@@ -16,9 +16,6 @@ The Sacred Band are currently critically understaffed, which is what this propos
  - [Magonid Dynasty](carthage_magonid)
 
 
-### Requirements:
-
- - is_player hidden_resource player_capital hidden_resource can_propose_sacred_band_double
 
 ### Effects:
 

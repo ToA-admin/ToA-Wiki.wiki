@@ -19,5 +19,5 @@ Learning to skirmish effectively requires an open space where lightly armed and 
 
 ### Effects:
 
- - Allows recruitment of [Missile Mercenaries](carthage_mis) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) is_player hidden_resource carthage_recruitment_available not hidden_resource poeni
+ - Allows recruitment of [Missile Mercenaries](Carthaginian_Mercenary_System) ([Council of Carthage](carthage), [Barcid Dynasty](carthage_barcid), [Magonid Dynasty](carthage_magonid), [Hannonian Dynasty](carthage_hannonian)) (unless in Africa)
 

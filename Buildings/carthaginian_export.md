@@ -18,7 +18,8 @@ Suitable in lands rich with natural resources, this policy allows an opportunity
 
 ### Requirements:
 
- - no_other_import_export is_player not hidden_resource poeni
+ - Not in Africa
+ - No [Import Focus](carthaginian_import)
 
 ### Effects:
 

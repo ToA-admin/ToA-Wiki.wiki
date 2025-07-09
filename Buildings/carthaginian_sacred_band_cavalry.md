@@ -18,7 +18,7 @@ The creation of Sacred Band Cavalry units, paired with the existing Sacred Band,
 
 ### Requirements:
 
- - is_player hidden_resource player_capital hidden_resource can_propose_sacred_band_cavalry
+ - [Sacred Band](Carthaginian_Laws) has been doubled
 
 ### Effects:
 

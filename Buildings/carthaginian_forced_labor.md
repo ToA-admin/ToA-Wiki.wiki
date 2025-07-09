@@ -18,7 +18,7 @@ Though a drastic measure, mass conscription of the population for the constructi
 
 ### Requirements:
 
- - is_player not hidden_resource poeni
+ - Not in Africa
 
 ### Effects:
 

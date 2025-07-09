@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/italic_hippodrome.PNG)
 
-| 4800 denarii | 6 turns | Large City | Upgrades to [Circus Maximus](italic_circus_maximus) |
-|------|------|------------------|---------------------|
+| 4800 denarii | 6 turns | Large City |
+|------|------|------------------|
 
 Elite Cavalry Stables train some of the finest mounted soldiers available to any army. Horses and men are looked after in considerable luxury - at least compared to where infantry are expected to live! Farriers and specialised armourers are also found here, allowing many types of cavalry to be trained. 
 
@@ -20,7 +20,7 @@ Some factions can upgrade this building when the settlement grows.
 
 ### Effects:
 
- - Allows recruitment of [Etruscan Riders](etruscan_riders) (Exp 1) (Etruscans) ([Etruscans](etruscans)) 
+ - Allows recruitment of [Etruscan Riders](etruscan_riders) (Exp 1) ([Etruscans](etruscans)) ([Etruscans](etruscans)) 
  - Allows recruitment of [Militia Cavalry](italic_militia_cavalry) (Exp 1) ([Samnites](samnites))
  - Allows recruitment of [Italic Noble Cavalry](italic_noble_cavalry)
 

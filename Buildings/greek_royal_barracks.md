@@ -30,11 +30,11 @@ The soldiers live relatively well, although discipline is hard. As a result, the
 ### Effects:
 
  - Allows recruitment of [Militia Hoplites](greek_hoplite_militia) (Exp 2) 
- - Allows recruitment of [Militia Hoplites](greek_hoplite_militia) (Exp 2) (Sparta, Thebes, Corinth, Syracuse, Athens, Eretria, Argos, Pergamon, Massilia) 
- - Allows recruitment of [Thureophoroi](thureophoroi) (Exp 2) (Sparta, Thebes, Corinth, Syracuse, Athens, Eretria, Argos, Pergamon) 
- - Allows recruitment of [Thureophoroi](thureophoroi) (Massilia) 
+ - Allows recruitment of [Militia Hoplites](greek_hoplite_militia) (Exp 2) 
+ - Allows recruitment of [Thureophoroi](thureophoroi) (Exp 2) ([Sparta](greek_cities), [Thebes](thebes), [Corinth](corinth), [Syracuse](syracuse), [Athens](athens), [Eretria](eretria), [Argos](argos), [Pergamon](pergamon)) 
+ - Allows recruitment of [Thureophoroi](thureophoroi) ([Massilia](massilia)) 
  - Allows recruitment of [Massilian Hoplites](massilian_hoplite) ([Massilia](massilia))
  - Allows recruitment of [Armoured Hoplites](greek_hoplite_elite) (Exp 2) ([Sparta](greek_cities), [Athens](athens), [Syracuse](syracuse), [Pergamon](pergamon), [Thebes](thebes), [Corinth](corinth), [Argos](argos), [Eretria](eretria))
- - Allows recruitment of [Sacred Band](theban_sacred_band) (Exp 2) (Thebes) ([Thebes](thebes)) hidden_resource thebes hidden_resource theban_sacred_band
- - Allows recruitment of [Spartan Hoplites](greek_hoplite_spartan) (Exp 2) (Sparta) ([Sparta](greek_cities)) hidden_resource sparta
+ - Allows recruitment of [Sacred Band](theban_sacred_band) (Exp 2) ([Thebes](thebes)) ([Thebes](thebes)) hidden_resource thebes hidden_resource theban_sacred_band
+ - Allows recruitment of [Spartan Hoplites](greek_hoplite_spartan) (Exp 2) ([Sparta](greek_cities)) ([Sparta](greek_cities)) hidden_resource sparta
 

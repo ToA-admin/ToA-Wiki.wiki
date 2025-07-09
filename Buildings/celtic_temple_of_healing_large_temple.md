@@ -2,8 +2,8 @@
 
 ![](Buildings/Images/barbarian_temple_of_healing_large_temple.PNG)
 
-| 1600 denarii | 3 turns | Minor City | Upgrades to [Temple of Healing Awesome Temple](celtic_temple_of_healing_awesome_temple) |
-|------|------|------------------|---------------------|
+| 1600 denarii | 3 turns | Minor City |
+|------|------|------------------|
 
 This Sacred Circle is dedicated to Belenus, the Celtic God of healing. He is also the God of prophecy, with oracular functions.
 
