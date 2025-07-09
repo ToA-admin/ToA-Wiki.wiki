@@ -13,10 +13,6 @@
  - [Lusitani](spain)
 
 
-### Requirements:
-
- - [Allied Polity](celtic_integrated_city)
-
 
 ### Effects:
 

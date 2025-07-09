@@ -20,15 +20,14 @@ Though humbler than the grand temples or bustling agoras, the Bouleuterion is no
  - [Eretria](eretria)
  - [Argos](argos)
  - [Pergamon](pergamon)
- - [Massilia](massilia)
 
 
 ### Requirements:
 
- - hidden_resource democracy
+ - [Democracy](Greek_Gvt)
 
 ### Effects:
 
- - +10% Happiness hidden_resource democracy
- - +2 Morale for troops recruited in the settlement hidden_resource democracy
+ - +10% Happiness
+ - +2 Morale for troops recruited in the settlement
 

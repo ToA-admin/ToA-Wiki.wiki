@@ -19,10 +19,6 @@ The Temple can be improved as the settlement grows in size and importance.
  - [Numidia](numidia)
 
 
-### Requirements:
-
- - [Aligned Polity](carthaginian_annexed_settlement)
-
 
 ### Effects:
 

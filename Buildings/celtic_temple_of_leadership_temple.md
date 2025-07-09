@@ -17,10 +17,6 @@ The Sacred Grove can be improved as the settlement grows in size and importance.
  - [Lusitani](spain)
 
 
-### Requirements:
-
- - [Aligned Polity](celtic_annexed_settlement)
-
 
 ### Effects:
 

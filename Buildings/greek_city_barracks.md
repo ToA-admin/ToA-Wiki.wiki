@@ -25,8 +25,6 @@ The men trained here are citizen-warriors: they have a real stake in the communi
 
 ### Effects:
 
- - Allows recruitment of [Militia Hoplites](greek_hoplite_militia) 
- - Allows recruitment of [Militia Hoplites](greek_hoplite_militia) 
- - Allows recruitment of [Thureophoroi](thureophoroi) ([Sparta](greek_cities), [Thebes](thebes), [Corinth](corinth), [Syracuse](syracuse), [Athens](athens), [Eretria](eretria), [Argos](argos), [Pergamon](pergamon)) 
- - Allows recruitment of [Thureophoroi](thureophoroi) ([Massilia](massilia)) 
+ - Allows recruitment of [Militia Hoplites](greek_hoplite_militia)
+ - Allows recruitment of [Thureophoroi](thureophoroi)
 

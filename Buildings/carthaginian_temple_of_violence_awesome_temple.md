@@ -16,11 +16,6 @@ Religion also makes a people feel happy and content to know that the Gods are ho
  - [Magonid Dynasty](carthage_magonid)
 
 
-### Requirements:
-
- - [Roman Polity](carthaginian_industrial_city)
-
-
 ### Effects:
 
  - +20% Happiness

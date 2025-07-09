@@ -23,9 +23,6 @@ Religion also makes a people feel happy and content to know that the Gods are ho
  - [Massilia](massilia)
 
 
-### Requirements:
-
- - [Core Polity](greek_core_city)
 
 
 ### Effects:

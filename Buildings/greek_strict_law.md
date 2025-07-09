@@ -13,9 +13,6 @@ Adopting a policy of isolation from the local barbarian tribes will certainly up
  - [Massilia](massilia)
 
 
-### Requirements:
-
- - no_other_loose_strict_law is_player not (in Africa)
 
 ### Effects:
 

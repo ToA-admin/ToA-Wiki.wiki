@@ -23,7 +23,6 @@ It is always better to attack an enemy from a distance, for then he cannot alway
 
 ### Effects:
 
- - Allows recruitment of [Slingers](carthaginian_slinger) ([Massilia](massilia))
  - Allows recruitment of [Greek Peltasts](greek_peltast) 
  - Allows recruitment of [Archers](greek_archer)
  - Allows recruitment of [Ballistas](greek_ballistas)

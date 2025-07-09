@@ -25,7 +25,6 @@ This building can be upgraded further when the settlement grows.
 
 ### Effects:
 
- - Allows recruitment of [Iberian Cavalry](carthaginian_cavalry) ([Massilia](massilia))
  - Allows recruitment of [Militia Cavalry](greek_cavalry)
  - Allows recruitment of [Greek Cavalry](greek_medium_cavalry) ([Sparta](greek_cities), [Athens](athens), [Argos](argos), [Eretria](eretria), [Pergamon](pergamon), [Thebes](thebes), [Corinth](corinth), [Syracuse](syracuse))
  - Allows recruitment of [Phocaean Lancers](phocaean_lancer) ([Massilia](massilia))

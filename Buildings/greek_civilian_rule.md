@@ -13,9 +13,6 @@ The Democratic political system has its upsides and downsides for the state. Whi
  - [Massilia](massilia)
 
 
-### Requirements:
-
- - is_player hidden_resource player_capital
 
 ### Effects:
 

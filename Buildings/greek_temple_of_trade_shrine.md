@@ -25,9 +25,6 @@ This Shrine can be improved as the settlement grows in size and importance.
  - [Massilia](massilia)
 
 
-### Requirements:
-
- - No other temples in the settlement
 
 ### Effects:
 

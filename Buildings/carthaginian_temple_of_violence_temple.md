@@ -18,11 +18,6 @@ The Temple can be improved as the settlement grows in size and importance.
  - [Magonid Dynasty](carthage_magonid)
 
 
-### Requirements:
-
- - [Aligned Polity](carthaginian_annexed_settlement)
-
-
 ### Effects:
 
  - +10% Happiness

@@ -25,9 +25,6 @@ This Temple can be improved as the settlement grows in size and importance.
  - [Massilia](massilia)
 
 
-### Requirements:
-
- - [Allied Polity](greek_integrated_city)
 
 
 ### Effects:

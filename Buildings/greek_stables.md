@@ -25,6 +25,5 @@ Horses are far too valuable to be used for farming (oxen, donkeys and slaves are
 
 ### Effects:
 
- - Allows recruitment of [Iberian Cavalry](carthaginian_cavalry) ([Massilia](massilia))
  - Allows recruitment of [Militia Cavalry](greek_cavalry)
 

@@ -17,10 +17,6 @@ Religion also makes a people feel happy and content to know that the Gods are ho
  - [Numidia](numidia)
 
 
-### Requirements:
-
- - [Roman Polity](carthaginian_industrial_city)
-
 
 ### Effects:
 

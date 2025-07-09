@@ -19,10 +19,6 @@ The Large Temple can be improved as the settlement grows in size and importance.
  - [Numidia](numidia)
 
 
-### Requirements:
-
- - [Allied Polity](carthaginian_integrated_city)
-
 
 ### Effects:
 

@@ -18,10 +18,6 @@ The Large Temple can be improved as the settlement grows in size and importance.
  - [Magonid Dynasty](carthage_magonid)
 
 
-### Requirements:
-
- - [Allied Polity](carthaginian_integrated_city)
-
 
 ### Effects:
 

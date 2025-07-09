@@ -18,7 +18,7 @@ The establishment of a merchant colony provides numerous benefits. The first is 
 ### Requirements:
 
  - [Port](greek_port)
- - merchant_colony_conditions
+ - [Oligarchy](Greek_Gvt) ([Sparta](greek_cities), [Athens](athens), [Argos](argos), [Eretria](eretria), [Pergamon](pergamon), [Thebes](thebes), [Corinth](corinth), [Syracuse](syracuse))
 
 ### Effects:
 

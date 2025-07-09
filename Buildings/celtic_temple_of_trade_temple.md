@@ -17,11 +17,6 @@ The Sacred Grove can be improved as the settlement grows in size and importance.
  - [Turdetani](turdetani)
 
 
-### Requirements:
-
- - [Aligned Polity](celtic_annexed_settlement)
-
-
 ### Effects:
 
  - +10% Happiness

@@ -19,10 +19,6 @@ The Shrine can be improved as the settlement grows in size and importance.
  - [Numidia](numidia)
 
 
-### Requirements:
-
- - No other temples in the settlement
-
 ### Effects:
 
  - +5% Happiness

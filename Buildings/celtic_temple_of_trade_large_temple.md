@@ -15,10 +15,6 @@ Religion also makes a people feel happy and content to know that the Gods are la
  - [Turdetani](turdetani)
 
 
-### Requirements:
-
- - [Allied Polity](celtic_integrated_city)
-
 
 ### Effects:
 
