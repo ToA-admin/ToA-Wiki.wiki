@@ -11,6 +11,7 @@ Thebes leads the Boeotian League, a fragile confederation of towns often more un
 A wise leader may rally Boeotia, strengthen alliances, and guide Thebes toward glory long before history’s heroes are even born.
 
 
+
 ## Units:
 
 - [African Mercenaries](african_infantry_merc)

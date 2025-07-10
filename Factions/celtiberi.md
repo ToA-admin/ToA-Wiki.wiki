@@ -11,6 +11,7 @@ These talents have attracted the attention of the seafaring peoples of the Medit
 The Celtiberi face similar challenges as their competitors in Iberia, so they must work to ensure that they can dominate the peninsula in the wars to come. This means securing their borders to the North so that attack from that direction is impossible. Once these points are secure, expansion along the coasts is likely to bring the greatest return in spoils, but will surely agitate the Mediterranean traders or the other Iberian groups. Perhaps a more balanced approach is advisable, although ultimately the position of the tribes is precarious. Should they not move fast, they will be overcome by the imperial powers waiting just beyond the horizon.
 
 
+
 ## Units:
 
 - [African Infantry](african_infantry)

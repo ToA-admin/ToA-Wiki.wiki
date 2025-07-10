@@ -9,6 +9,7 @@ From its vantage on the island of Euboea, Eretria has long been a maritime power
 Today, surrounded by rivals on the Greek mainland and across the Aegean, Eretria faces familiar choices: to trust in its navy, in trade, and in its ancient alliances, or to reach out boldly to new partners. The seas offer wealth and peril alike, and only a ruler with courage and cunning can ensure Eretria’s freedom and prosperity among the shifting tides of Greek and foreign ambition.
 
 
+
 ## Units:
 
 - [African Mercenaries](african_infantry_merc)

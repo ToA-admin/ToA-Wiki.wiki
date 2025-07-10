@@ -74,11 +74,18 @@ def translate_faction_name(faction):
     
 def find_faction_description(faction):
     if faction.startswith('romans_'):
-        faction.replace("romans_", '')
+        faction = faction.replace("romans_", '')
+    res = ''
+    followup = False
     for line in text_lines:
         if line.startswith('{IMPERIAL_CAMPAIGN_' + faction.upper() + '_DESCR}'):
-            return line.replace('{IMPERIAL_CAMPAIGN_' + faction.upper() + '_DESCR}', '').replace('\\n', '\n')
-    return ''
+           res += line.replace('{IMPERIAL_CAMPAIGN_' + faction.upper() + '_DESCR}', '')
+           followup = True
+        elif followup and (line.startswith('{') or line.startswith('¬')):
+            followup = False
+        elif followup:
+            res += line
+    return res.replace('\\n', '\n')
 
 def replace_culture(list):
     for item in list:

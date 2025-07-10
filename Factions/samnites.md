@@ -9,6 +9,7 @@ The Samnites are a rugged and headstrong people. While they are divided among fo
 Yet in this hour the Samnites are gravely tested, they must respond to the growing pressures on all sides. Most close to home are the Romans, a distantly related people whose ambitions are troubling to say the least. This threat must be dealt with quickly before the Romans can assemble greater power or call upon support from Samnite enemies. Perhaps the Etruscans to the North would be worthy allies, though such diplomacies are often fickle.
 
 
+
 ## Units:
 
 - [Allied Tarentine Cavalry](allied_tarentine_cavalry)

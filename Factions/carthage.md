@@ -7,6 +7,11 @@
 By tradition, Carthage was founded by Queen Dido who had fled from the city of Tyre in Phoenicia after her husband was killed by her brother. Even in the days of legend there was a link with Rome, because Aeneas of Troy, the father to the Romans, was the lover of Dido and then abandoned her. In her grief she killed herself, cursing Aeneas and his descendants as she died.
 
  
+Carthage - the name means ‘new town’ - continued to flourish, a Phoenician colony that outgrew and survived its parent land. The Phoenicians - and their successors the Carthaginians - must be credited with the invention of glass, the bireme galley and with being expert traders thanks to their superb navigational skills. Even before the Greeks reached the Western Mediterranean, Carthage was a superbly wealthy city, thanks to its mastery of the seas. Carthaginian colonies - colonies of the original Phoenician colony - now ring the sea (modern Barcelona is named after the famous Barca family). Carthage is a maritime power, with only a relatively small landowning class to provide military land power. This, however, does not matter as long as Carthage continues to be wealthy. Its coffers pay for mercenaries in abundance when the city needs to go to war.
+
+ 
+And it is this wealth, mastery of trade and expansion along the Mediterranean coast towards Italy that brings Carthage into direct confrontation with the newly rising power of Rome. Now, perhaps, it is time for Dido’s curse to have its full effects on the children of Aeneas...
+
 
 
 ## Units:

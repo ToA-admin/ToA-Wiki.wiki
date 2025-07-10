@@ -9,6 +9,7 @@ The tribes of Western Iberia have stood in the path of all movement of goods Nor
 Once a comfortable position on the Atlantic coast, the territories of the Lusitani are now under threat from all sides. The Carthaginians are pursuing a policy of domination if not outright conquest of Iberia, and the other groups in the peninsula are jockeying for the support of foreign help to strengthen themselves in the face of these threats. If the Lusitani do not act quickly, they will soon be crushed by the imperial powers that are amassing. They must either redouble their ties with the Carthaginians, or else find new allies. Once this is done, a drive in a single direction to secure power in Iberia is necessary. The Lusitani are brave warriors, but cannot defeat the organized armies of the Mediterranean people without first acquiring their techniques and technologies. Therefore, some tact is required in the art of diplomacy. A skilled negotiator and strategist will make use of his surroundings, for there is comparatively little of note within the confines of Lusitani culture that could fuel aspirations of grand conquest.
 
 
+
 ## Units:
 
 - [African Infantry](african_infantry)

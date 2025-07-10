@@ -11,6 +11,7 @@ Therefore, necessary procedures must be put into place. The Massilians founded t
 Should the Massilians wish to see the prospering of Greek culture in the Western Mediterranean continue, they must draw up alliances with the other Greek cities of the region or else look to building an empire of their own. This will involve careful negotiations with the barbarian powers, but Greek industry is superior to that of its neighbors. The fear is in disunity and lack of manpower, and these issues can only be solved by incorporating non-Greek territories and cooperating with all of the needs of the new state in an efficient manner. A wise Massilian ruler will see that the people are well taken care of, and that trade prospers, but he must not grow complacent in the strength of one city. If he does this, he will meet the fate of all of Greece.
 
 
+
 ## Units:
 
 - [African Mercenaries](african_infantry_merc)

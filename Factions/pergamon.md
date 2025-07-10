@@ -9,6 +9,7 @@ Pergamon stands as a beacon of learning and culture in Asia Minor, crowned by it
 Yet Pergamon’s greatness is built on the edge of a sword: to the east lies shadow of renewed Persian might, while to the west, Macedonian influence grows ever stronger. To secure its place among the Hellenistic powers, Pergamon must balance cultured patronage with military readiness, expanding its dominion and prestige to match the dreams of its learned kings.
 
 
+
 ## Units:
 
 - [African Mercenaries](african_infantry_merc)

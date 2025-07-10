@@ -4,13 +4,6 @@
 
 ### Culture: Greek
 
-The Greeks have a right to be proud. They are the fathers of democracy and reason, bringers of civilization and culture to the lands around the Mediterranean. There are few corners of the known world that have not felt the tread of a Greek army, or been graced by the magnificence of Greek architecture. The world is only the way it is because Greeks fought off the despots of Persia, and because Alexander led Greeks to the ends of the earth!
-
-Now, however, the Greeks are reduced in power, and largely confined to their original homelands. A loose confederation of city-states and petty kingdoms, held together by a need for mutual protection, is what remains. But there could still be greatness within Greece. The same blood that once defied Xerxes still runs in the veins of Athenians, Thebans, Spartans and the rest. The men of Greece still value their independence and civilization, and could still take this back to every corner of the world.
-
- 
-
-
 ## Units:
 
 - [African Mercenaries](african_infantry_merc)

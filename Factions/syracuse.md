@@ -9,6 +9,7 @@ Syracuse, jewel of Sicily, has withstood Carthaginian sieges, Athenian ambition,
 The Syracusans now face a choice that has confronted them for generations: whether to dominate Sicily alone, to lead a pan-Hellenic alliance against Phoenician and Roman encroachment, or to bend pragmatically before stronger neighbors. A wise tyrant — or a cunning council — might restore Syracuse’s former glory and prove that the city’s destiny is not yet spent.
 
 
+
 ## Units:
 
 - [African Mercenaries](african_infantry_merc)

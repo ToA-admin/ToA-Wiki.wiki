@@ -9,6 +9,7 @@ The Etruscans are a mysterious people by the reckoning of the Greeks, foreign in
 A league of city states pools all the resources of these people together, the Etruscan leaders would be wise to bolster their mountain passes in the North and quickly subdue Rome before it can gather yet more strength. A swift blow into Latium would shatter the region and restore it under Etruscan control, when power is secured there, why not look to the further South and to the Samnites in the East?
 
 
+
 ## Units:
 
 - [Allied Punic Cavalry](allied_punic_cavalry)

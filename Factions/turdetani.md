@@ -11,6 +11,7 @@ The Turdetani have been living in Iberia for longer than any other group, and th
 Such is the political position in Iberia for the Turdetani. A wise king of these ancient people will take inspiration from his barbarian neighbours in regards to lust for battle, as only through virtuous display will the elite spring to action. Additionally, he will find solace in making an exchange of precious commodities with the Mediterranean traders, so as to entrench the prestige of the Turdetani for all the long years to come.
 
 
+
 ## Units:
 
 - [African Infantry](african_infantry)

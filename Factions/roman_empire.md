@@ -4,9 +4,6 @@
 
 ### Culture: Roman
 
-The Roman Empire description
-
-
 ## Units:
 
 - [Aquitanian Sailors](aquitanian_sailors)

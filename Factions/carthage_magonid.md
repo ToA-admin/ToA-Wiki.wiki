@@ -9,6 +9,7 @@ Since the founding of Carthage, North Africa has been the heart of the Punic wor
 Ensconced in a caste of such high aristocracy, few local officials could stand to obstruct the Magonid takeover of this heartland of Carthage’s domain. Few families could claim to be as loyal or as venerable as the Magonids, and very few indeed could stake more to lose with the destruction of the republic in its current form. Masters of overseas trade and all creeds of economic activity, the Magonids have asserted themselves as the preeminent Carthaginian family both politically and financially. For a frontier they have only their lack of participation in the many wars of the republic abroad. A great leader of the Magonid family would assert himself in the wars of Iberia and Sicily, ousting the other contenders to power before finally shaking off the yoke of the useless bureaucrats of Carthage.
 
 
+
 ## Units:
 
 - [African Cavalry](african_cavalry)

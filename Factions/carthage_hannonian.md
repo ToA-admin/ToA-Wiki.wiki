@@ -9,6 +9,7 @@ While the existence of an overbearing political body made up of hundreds of repr
 The Hannonians have reserved little love from the other contenders to supremacy in the republic, the Magonids view them as upstart merchants and political weasels, while the Barcids admonish them for their cowardice. This is of little consequence, for as long as the Hannonians can maintain the support of the capital the other families can bicker all they wish. It will be important for the Hannonians to consolidate their sphere of influence in Sicily and Southern Italy before long, especially as Carthage’s power grows in other parts of the world. Rome looms on the horizon, a policy of appeasement might work for a time, but sooner or later the Italian hegemon will turn its gaze to brave Carthage.
 
 
+
 ## Units:
 
 - [African Cavalry](african_cavalry)

@@ -9,6 +9,7 @@ The Carthaginians are an essentially mercantile people, relying on mercenaries t
 This great military ambition puts them at odds with the more soft and delicate culture of the majority of the republic, and an expansionist policy is unlikely to make friends in neighboring lands. As a result of their taciturn foreign policy, the Barcids have few friends and must move quickly to gain the respect of their kinsmen. The greatest prize for this family would be the conquest of Italy, a region quickly rising under the direction of a city state called Rome. An empire that stretches from Iberia to Italy would dominate the Western Mediterranean, and finally assert Barcid power over the rest of the republic.
 
 
+
 ## Units:
 
 - [African Cavalry](african_cavalry)

@@ -9,6 +9,7 @@ Argos, one of the oldest cities of Greece, holds a heritage that stretches back 
 Now, as the balance of power in Greece trembles under the ongoing tensions between the Athenians and the Spartans, Argos must choose its path: to rise again as a champion of Hellenic freedom, or to bend the knee to a greater power. A wise ruler might rally the cities of the Argolid, fortify alliances, and rekindle the spirit of the legendary kings of Argos to forge a new destiny worthy of the city’s storied past.
 
 
+
 ## Units:
 
 - [African Mercenaries](african_infantry_merc)
