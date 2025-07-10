@@ -8,3 +8,5 @@
 These steps should be done in this order as certain steps within each script will need the output of the previous ones.
 
 It is unlikely that any script will have problems running and generating the wiki, but be more careful about [generate_buildings.py](generate_buildings.py) as it is the most likely to give you problems (and double-check its outcomes).
+
+Places where you need to change stuff in the scripts are marked with comments (ctrl + f for "# CHANGE HERE FOR OTHER MODS").
