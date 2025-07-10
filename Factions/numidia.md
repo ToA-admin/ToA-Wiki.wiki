@@ -4,7 +4,7 @@
 
 ### Culture: Carthaginian
 
-
+The Numidians are natural horsemen, and produce some of the finest cavalry in all Africa, if not the world. They are famed for riding without saddles or reins, using only sticks to direct their horses. Nevertheless, those who have witnessed Numidian cavalry say they manoeuvre with 'the grace of a flock of birds'.
 
 ## Units:
 
