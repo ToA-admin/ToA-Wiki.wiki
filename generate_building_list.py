@@ -7,6 +7,8 @@ md_files = [f for f in os.listdir(units_folder) if f.endswith(".md") and f != "R
 
 lines = ["# List of Buildings\n"]
 
+
+# CHANGE HERE FOR OTHER MODS
 carthaginian = ["## Carthaginian Buildings\n"]
 celtic = ["## Celtic Buildings\n"]
 greek = ["## Greek Buildings\n"]
@@ -26,6 +28,7 @@ for md_file in sorted(md_files):
             title = md_file  # fallback if file is empty
     # add as markdown link
     md_file = md_file.replace('.md', '')
+    # CHANGE HERE FOR OTHER MODS
     if md_file.startswith('carthaginian_'):
         carthaginian.append(f"- [{title}]({md_file})")
     if md_file.startswith('celtic_'):
@@ -37,6 +40,7 @@ for md_file in sorted(md_files):
     if md_file.startswith('roman_'):
         roman.append(f"- [{title}]({md_file})")
 
+# CHANGE HERE FOR OTHER MODS
 cultures = [carthaginian, celtic, greek, italic, roman]
 
 for culture in cultures:

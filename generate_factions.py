@@ -2,11 +2,14 @@ import shutil
 import os
 import re
 
+# CHANGE HERE FOR OTHER MODS
 modfolder = 'D:/ToA_versions/Greeks'
 
 path_to_edu = modfolder + '/data/export_descr_unit.txt'
 path_to_text = modfolder + '/data/text/campaign_descriptions.txt'
 
+# CHANGE HERE FOR OTHER MODS
+# Create a folder somewhere where all the faction symbols are in png format
 path_to_card = modfolder + '/data/ui/png/factions/symbol128_FACTION_roll.PNG'
 dst_card = "C:/Users/emts2/Desktop/toa-wiki/ToA-Wiki.wiki/Factions/Images/FACTION.PNG"
 
@@ -15,6 +18,7 @@ with open(path_to_edu, "r", encoding="utf-8") as f:
 with open(path_to_text, "r", encoding="utf-16le") as f:
     text_lines = f.readlines()
 
+# CHANGE HERE FOR OTHER MODS - Same as the ones in generate_buildings.py except without the fallback culture
 roman = ["roman", ["romans_julii", "romans_brutii", "romans_scipii", "romans_senate", "roman_empire"]]
 carthaginian = ["carthaginian", ["carthage", "carthage_hannonian", "carthage_barcid", "carthage_magonid", "numidia"]]
 greek = ["greek", ["greek_cities", "thebes", "corinth", "syracuse", "athens", "eretria", "argos", "pergamon", "massilia"]]
@@ -22,6 +26,7 @@ italic = ["italic", ["samnites", "etruscans"]]
 celtic = ["celtic", ["spain", "turdetani", "celtiberi"]]
 cultures = [roman, carthaginian, greek, italic, celtic]
 
+# CHANGE HERE FOR OTHER MODS - Same as the function in generate_buildings.py, if you changed that one you can simply copy it
 def translate_faction_name(faction):
     if faction == 'romans_julii':
         return "The House of Julii"
@@ -73,6 +78,7 @@ def translate_faction_name(faction):
         return "Celtiberi"
     
 def find_faction_description(faction):
+    # CHANGE HERE FOR OTHER MODS - Or don't. I'm not sure why this works different for the romans lol
     if faction.startswith('romans_'):
         faction = faction.replace("romans_", '')
     res = ''

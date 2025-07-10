@@ -2,6 +2,7 @@ import shutil
 import os
 import re
 
+# CHANGE HERE FOR OTHER MODS
 modfolder = 'D:/ToA_versions/Greeks'
 
 path_to_edu = modfolder + '/data/export_descr_unit.txt'
@@ -10,6 +11,8 @@ path_to_edb = modfolder + '/data/export_descr_buildings.txt'
 path_to_text = modfolder + '/data/text/export_buildings.txt'
 path_to_ebi = modfolder + '/data/text/expanded_bi.txt'
 
+# CHANGE HERE FOR OTHER MODS
+# every building card of all cultures should be put in a folder in png format for this to work
 path_to_card = modfolder + '/data/ui/png/buildings/#CULTURE_BUILDING_NAME.PNG'
 dst_card = "C:/Users/emts2/Desktop/toa-wiki/ToA-Wiki.wiki/Buildings/Images/CULTURE_BUILDING_NAME.PNG"
 
@@ -47,19 +50,17 @@ def find_line_text(start, lines):
     return None
 
 
+# CHANGE HERE FOR OTHER MODS
 roman = ["roman", ["romans_julii", "romans_brutii", "romans_scipii", "romans_senate", "roman_empire"], None]
 carthaginian = ["carthaginian", ["carthage", "carthage_hannonian", "carthage_barcid", "carthage_magonid", "numidia"], "eastern"]
 greek = ["greek", ["greek_cities", "thebes", "corinth", "syracuse", "athens", "eretria", "argos", "pergamon", "massilia"], "roman"]
 italic = ["italic", ["samnites", "etruscans"], "roman"]
 celtic = ["celtic", ["spain", "turdetani", "celtiberi"], "barbarian"]
 
+# CHANGE HERE FOR OTHER MODS
 cultures = [roman, carthaginian, greek, italic, celtic]
 
 # building format: [name, requirements, capabilities, cost, turns, settlement_level, upgrade]
-#buildings = []
-
-#for line in edb_lines:
-#    if line.startswith("\t\t"):
 
 def parse_buildings(filename):
     buildings = []
@@ -124,12 +125,9 @@ def parse_buildings(filename):
 
 building_template = "# BUILDING_NAME\n\n![](Buildings/Images/CULTURE_BUILDING_CODE.PNG)\n\n| COST denarii | TIME turns | SETTLEMENT_LEVEL | Upgrades to UPGRADE |\n|------|------|------------------|---------------------|\n\nDESCRIPTION\n\n### Available to:\n\nFACTIONS\n\n### Requirements:\n\nREQUIREMENTS\n\n### Effects:\n\nEFFECTS\n"
 
-# roman = ["roman", ["romans_julii", "romans_brutii", "romans_scipii", "romans_senate", "roman_empire"], None]
-# carthaginian = ["carthaginian", ["carthage", "carthage_hannonian", "carthage_barcid", "carthage_magonid", "numidia"], "eastern"]
-# greek = ["greek", ["greek_cities", "thebes", "corinth", "syracuse", "athens", "eretria", "argos", "pergamon", "massilia"], "roman"]
-# italic = ["italic", ["samnites", "etruscans"], "roman"]
-# celtic = ["celtic", ["spain", "turdetani", "celtiberi"], "barbarian"]
 
+
+# CHANGE HERE FOR OTHER MODS
 def translate_faction_name(faction):
     if faction == 'romans_julii':
         return "The House of Julii"
@@ -360,6 +358,7 @@ def get_buildings_required(culture, req):
 
     return res, req
 
+# CHANGE HERE FOR OTHER MODS
 def translate_major_event(me):
     if me == 'marian_reforms':
         return "[Marian Reforms](Marian_Reforms)"
@@ -440,6 +439,7 @@ def find_unit_ownership(l):
                 res[i] = res[i].strip()
             return res
 
+# No need to change this, if there aren't custom conditions named roman_dominion_{1-5} this shouldn't make a difference
 roman_dominions = ['[Subjugated Polity](occupied_settlement)',
                    '[Aligned Polity](annexed_settlement)',
                    '[Allied Polity](integrated_city)',
@@ -593,8 +593,6 @@ for building in buildings:
             # TO DO: Effects
             eff_list = []
             for eff in building[2]:
-                if building[0] == 'army_barracks' and culture[0] == 'carthaginian':
-                    print("here")
                 eff = eff.split("requires")
                 cap = eff[0].strip()
                 req = None

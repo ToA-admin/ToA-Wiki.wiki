@@ -1,12 +1,18 @@
 import shutil
 import os
 
+# CHANGE HERE FOR OTHER MODS
 modfolder = 'D:/ToA_versions/Greeks'
 
 path_to_edu = modfolder + '/data/export_descr_unit.txt'
 path_to_text = modfolder + '/data/text/export_units.txt'
+
+# CHANGE HERE FOR OTHER MODS
+# Create a folder structure the same as the units/ folder (unit_info isn't actually used so don't worry about it) in the mod, but with all cards converted to png
+# If you don't want certain units to appear, keep in mind this will filter out any units it cannot find a unit card of
 path_to_card = modfolder + '/data/ui/png/units/FACTION/#UNIT_NAME.PNG'
 path_to_info = modfolder + '/data/ui/png/unit_info/FACTION/UNIT_NAME_info.PNG'
+
 dst_card = "C:/Users/emts2/Desktop/toa-wiki/ToA-Wiki.wiki/Units/Images/#UNIT_NAME.PNG"
 dst_info = "C:/Users/emts2/Desktop/toa-wiki/ToA-Wiki.wiki/Units/Images/UNIT_NAME_info.PNG"
 
